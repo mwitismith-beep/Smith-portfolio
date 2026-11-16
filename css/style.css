@@ -1,0 +1,380 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+:root {
+    --background: #A69080;
+    --secondary-background: #93785B;
+    --header-background: #3E362E;
+
+    --primary-color: #865D36;
+    --highlight-color: #AC8968;
+
+    --text-color: #241B16;
+    --muted-color: #2B211A;
+    --light-text: #F8F1E9;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+/* NAVIGATION BAR */
+
+/* NAVIGATION BAR */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background-color: var(--header-background);
+    color: var(--light-text);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+    box-shadow: 0 4px 20px rgba(62, 54, 46, 0.15);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #DCC3A8;
+}
+
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #E7C9A7;
+}
+
+
+.hero {
+    max-width: 1200px;
+    min-height: 80vh;
+
+    margin: auto;
+    padding: 80px 5%;
+
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+
+   background: radial-gradient(
+    circle at 80% 40%,
+    rgba(147, 120, 91, 0.20),
+    transparent 48%
+);
+}
+
+/* Introduction */
+
+.hero-content {
+    animation: fadeUp 1s ease forwards;
+}
+
+.greeting {
+    color: #3E362E;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #3E362E;
+}
+
+.hero h2 {
+    font-size: 23px;
+    font-weight: 500;
+    color: var(--muted-color);
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    font-size: 15px;
+    color: var(--muted-color);
+    max-width: 550px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* PRIMARY BUTTON */
+
+.primary-btn {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+}
+
+.primary-btn:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 25px rgba(62, 54, 46, 0.30);
+}
+
+/* Secondary Button */
+
+.secondary-btn {
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+}
+
+.secondary-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--background);
+
+    transform: scale(1.05);
+}
+
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 320px;
+    height: 320px;
+
+    max-width: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 50%;
+
+    border: 5px solid var(--primary-color);
+
+box-shadow:
+    0 0 25px rgba(134, 93, 54, 0.25),
+    0 0 60px rgba(172, 137, 104, 0.15);
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.profile-photo:hover {
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 35px rgba(134, 93, 54, 0.40),
+        0 0 75px rgba(172, 137, 104, 0.20);
+}
+/* SOCIAL LINKS */
+
+.social-links {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.social-links a {
+    font-size: 14px;
+    color: var(--muted-color);
+    font-weight: 500;
+
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+/* FOOTER */
+
+.site-footer {
+    text-align: center;
+    padding: 25px;
+
+    background-color: var(--header-background);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.site-footer p {
+    font-size: 13px;
+    color: var(--light-text);
+    margin: 5px 0;
+}
+
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+
+        padding: 50px 5%;
+        gap: 40px;
+    }
+
+    .hero-content {
+        order: 2;
+    }
+
+    .hero-image {
+        order: 1;
+    }
+
+    .profile-photo {
+        width: 250px;
+        height: 250px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .profile-photo {
+        width: 210px;
+        height: 210px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        text-align: center;
+    }
+
+}
+
+/* Accessibility: reduce motion when requested */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-content {
+        animation: none;
+    }
+
+    .btn,
+    .profile-photo,
+    .social-links a {
+        transition: none;
+    }
+
+}
