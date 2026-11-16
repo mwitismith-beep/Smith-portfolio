@@ -378,3 +378,278 @@ box-shadow:
     }
 
 }
+/* ==================================
+   ABOUT PAGE
+================================== */
+
+.about-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 5%;
+}
+
+/* ABOUT PAGE HEADING */
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.about-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 56px);
+    color: var(--text-color);
+    margin-bottom: 15px;
+}
+
+.about-heading h1 span {
+    color: #3E362E;
+}
+
+.about-heading p {
+    font-size: 17px;
+    color: var(--muted-color);
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+/* PERSONAL INTRODUCTION */
+
+.about-intro {
+    background: rgba(248, 241, 233, 0.35);
+
+    padding: 40px;
+    margin-bottom: 35px;
+
+    border-radius: 15px;
+
+    border-left: 5px solid #865D36;
+
+    box-shadow: 0 8px 25px rgba(62, 54, 46, 0.08);
+}
+
+.about-intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #3E362E;
+    margin-bottom: 20px;
+}
+
+.about-intro p {
+    font-size: 16px;
+    color: var(--text-color);
+
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.about-intro p:last-child {
+    margin-bottom: 0;
+}
+/* PROGRAMMING JOURNEY */
+
+.about-journey {
+    background: rgba(248, 241, 233, 0.20);
+
+    padding: 40px;
+    margin-bottom: 60px;
+
+    border-radius: 15px;
+
+    border: 1px solid rgba(62, 54, 46, 0.15);
+}
+
+.about-journey h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #3E362E;
+    margin-bottom: 20px;
+}
+
+.about-journey p {
+    font-size: 16px;
+    line-height: 1.9;
+
+    color: var(--text-color);
+    margin-bottom: 15px;
+}
+
+.about-journey p:last-child {
+    margin-bottom: 0;
+}
+/* INTERESTS SECTION */
+
+.interests-section {
+    margin-bottom: 70px;
+}
+
+.interests-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #3E362E;
+
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* INTERESTS GRID */
+
+.interests-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+/* INDIVIDUAL INTEREST CARDS */
+
+.interest-card {
+    background: rgba(248, 241, 233, 0.35);
+
+    padding: 35px 25px;
+
+    border-radius: 15px;
+
+    border: 1px solid rgba(62, 54, 46, 0.12);
+
+    box-shadow: 0 5px 20px rgba(62, 54, 46, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.interest-card h3 {
+    font-size: 21px;
+    color: #3E362E;
+
+    margin-bottom: 15px;
+}
+
+.interest-card p {
+    font-size: 15px;
+    color: var(--muted-color);
+
+    line-height: 1.8;
+}
+
+/* HOVER EFFECT */
+
+.interest-card:hover {
+    transform: translateY(-8px);
+
+    background-color: rgba(248, 241, 233, 0.55);
+
+    box-shadow: 0 15px 30px rgba(62, 54, 46, 0.18);
+}
+/* FUTURE GOALS */
+
+.goals-section {
+    background-color: #3E362E;
+
+    padding: 45px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 12px 30px rgba(62, 54, 46, 0.18);
+}
+
+.goals-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+
+    color: #F8F1E9;
+
+    margin-bottom: 20px;
+}
+
+.goals-section p {
+    font-size: 16px;
+
+    color: #E7D8CB;
+
+    line-height: 1.9;
+
+    margin-bottom: 15px;
+}
+
+.goals-section p:last-child {
+    margin-bottom: 0;
+}
+/* ==================================
+   ABOUT PAGE RESPONSIVENESS
+================================== */
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    .interests-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-section {
+        padding: 60px 5%;
+    }
+
+}
+
+/* MOBILE PHONES */
+
+@media (max-width: 600px) {
+
+    .about-section {
+        padding: 45px 5%;
+    }
+
+    .about-heading {
+        margin-bottom: 40px;
+    }
+
+    .about-heading p {
+        font-size: 15px;
+    }
+
+    .about-intro,
+    .about-journey {
+        padding: 25px;
+    }
+
+    .about-intro h2,
+    .about-journey h2 {
+        font-size: 25px;
+    }
+
+    .interests-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .interests-section h2 {
+        font-size: 30px;
+    }
+
+    .goals-section {
+        padding: 30px 25px;
+    }
+
+    .goals-section h2 {
+        font-size: 27px;
+    }
+
+}
+
+/* RESPECT REDUCED-MOTION PREFERENCES */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .interest-card {
+        transition: none;
+    }
+
+    .interest-card:hover {
+        transform: none;
+    }
+
+}
